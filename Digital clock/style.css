@@ -1,0 +1,53 @@
+body {
+  background-color: #111;
+  color: #00ffcc;
+  font-family: 'Courier New', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.5s;
+}
+
+.clock-container {
+  background: #222;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00ffcc;
+  text-align: center;
+}
+
+h1 {
+  font-size: 60px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+#date {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #00ffcc;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+body.light-mode {
+  background-color: #eee;
+  color: #222;
+}
+
+body.light-mode .clock-container {
+  background: #fff;
+  box-shadow: 0 0 20px #aaa;
+}
+
+body.light-mode button {
+  background-color: #222;
+  color: #fff;
+}
